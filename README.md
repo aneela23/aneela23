@@ -73,9 +73,11 @@ Built cloud-based healthcare analytics pipelines and transformation models suppo
 
 ## 🎓 Certifications
 
-- 🏅 AWS Certified Solutions Architect – Associate
-- 🏅 Google Cloud Generative AI Fundamentals
-- 🏅 Snowflake Badge Certifications
+- 🏅 AWS Certified Solutions Architect - Associate
+- 🏅 Microsoft Certified: Fabric Data Engineer Associate
+- 🏅 Snowflake Badge Certifications 
+- 🏅 Databricks Accredited AI Agent Fundamentals
+- 🏅 Google Cloud Generative AI Fundamentals 
 - 🏅 Microsoft Certified: Machine Learning
 
 ---
