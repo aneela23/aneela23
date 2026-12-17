@@ -94,6 +94,7 @@ Built cloud-based healthcare analytics pipelines and transformation models suppo
 
 🌐 [LinkedIn](https://www.linkedin.com/in/aneelag)  
 🏅 [AWS Certification](https://www.credly.com/badges/831f3e1a-0543-4e0e-be62-3732dbd39eba/public_url)  
+🏅 [Microsoft Fabric Data Engineer](https://learn.microsoft.com/en-us/users/aneelagarapati-4969/credentials/248cd9c73d6fb394)
 🏅 [Google Cloud Skills Profile](https://www.cloudskillsboost.google/public_profiles/089c31c7-997b-4521-bcce-9cfcc3ecb871)
 
 ---
